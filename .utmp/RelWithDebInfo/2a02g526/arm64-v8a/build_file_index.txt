@@ -1,0 +1,2 @@
+C:\Disk-D\smt-6\avr\ARVR-UAS\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Disk-D\smt-6\avr\ARVR-UAS\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
